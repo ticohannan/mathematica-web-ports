@@ -15,7 +15,7 @@ Since v0.1.34 the apps listed here have a switch beside "Initial settings": **er
 
 To go back to the last version without the switch: tag `pre-fixed-mode-v0.1.33` (= v0.1.33, commit `b4569b0`).
 
-Apps with the switch: 36; corrections: 67. Code version 0.1.44.
+Apps with the switch: 37; corrections: 69. Code version 0.1.45.
 
 ## Motion Planning for Robot Path around Obstacles (`demos/motion-planning/`)
 
@@ -263,3 +263,10 @@ Apps with the switch: 36; corrections: 67. Code version 0.1.44.
 |---|---|---|
 | E-SY-01 | the plot's vertical axis is labelled "wh/m2", an energy per area, but the curves are irradiances, powers per area in W/m² (the full tracker's 1032 at noon on June 21 is 1032 W/m²). | the axis is labelled "W/m2". |
 | E-SY-02 | the bar chart's unit "Energy Yield kW/h/da" reads as kilowatts per hour per day; the bars are energies per area and day, kWh/m² per day (the sum of the irradiances over the day in steps of 0.1 h, divided by 10000). | the unit reads "Energy Yield kWh/m2/day". |
+
+## Constrained Random Walk (`demos/constrained-random-walk/`, since v0.1.45)
+
+| Finding | The original (kept) | Corrected |
+|---|---|---|
+| E-CW-01 | the slider "mean step size" sets the scale σ = d of the Rayleigh distribution of the step lengths; their mean is d √(π/2) ≈ 1.25 d (d = 1.5: mean step 1.88). | the step lengths are drawn with σ = d/√(π/2), so their mean is the slider's value d (1.5 there). |
+| E-CW-02 | a step is refused only when its end point is outside the square or beyond the wall's x range outside the opening; a step that ends inside the opening (or past the wall) may cut through a corner of the wall. | a step is refused when the segment of the step meets either rectangle of the wall, so the path never crosses the wall. |

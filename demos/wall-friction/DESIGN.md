@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Code version: | 0.1.44 |
+| Code version: | 0.1.45 |
 | Document revision | 2 (2026-10-27) |
 | Status | describes the app as implemented; changes go through Proposed changes (§8) |
 | Original | Wolfram Demonstrations Project, "Moving Two Particles with Shared Control Inputs Using Wall Friction", contributed by Shiva Shahrokhi and Aaron T. Becker, published 2015-11-23 (CC BY-NC-SA 3.0). <https://demonstrations.wolfram.com/MovingTwoParticlesWithSharedControlInputsUsingWallFriction/> Source as text: [`docs/original-source/wall-friction.txt`](../../docs/original-source/wall-friction.txt); snapshots `docs/original-snapshots/wall-friction-1…4.png`; saved states `tests/golden/wall-friction.original-states.json` (`states[0]` the live state, `specs` the Manipulate's initial values, `snapshots` the four snapshots' settings) |
@@ -223,6 +223,7 @@ Proposals for this app are tracked separately.
 | 18 | v0.1.42 | 2026-11-23 | version number (v0.1.42: one new app, Potential Fields, from Dr. Becker's Lecture 22 notebook; no shared code changed); no change to this app's code, behaviour or picture |
 | 19 | v0.1.43 | 2026-11-25 | version number (v0.1.43: Dr. Becker's changes to Artificial Potential Fields; no shared code changed); no change to this app's code, behaviour or picture |
 | 20 | v0.1.44 | 2026-11-27 | version number (v0.1.44: eight new apps, on predator–prey agents, Gaussian autocorrelation, solar mountings, asteroid-belt resonances, a planetary atmosphere, batch distillation, degrees of freedom of a distillation and Carnot cycles; no shared code changed); no change to this app's code, behaviour or picture |
+| 21 | v0.1.45 | 2026-11-30 | version number (v0.1.45: one new app, Constrained Random Walk; no shared code changed); no change to this app's code, behaviour or picture |
 
 ## 10. Improvements to consider (not implemented)
 

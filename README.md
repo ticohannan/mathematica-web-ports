@@ -2,7 +2,7 @@
 
 **Live site:** <https://ticohannan.github.io/mathematica-web-ports/> · **Source:** <https://github.com/ticohannan/mathematica-web-ports>
 
-Eighty-five Mathematica `Manipulate` demonstrations (and two lecture notebooks) re-implemented as a **static website**:
+Eighty-six Mathematica `Manipulate` demonstrations (and two lecture notebooks) re-implemented as a **static website**:
 plain HTML + JavaScript (ES modules, no build step), SVG for 2D, three.js/WebGL for 3D.
 
 | Demo | Folder | Rendering | Interaction |
@@ -94,6 +94,7 @@ plain HTML + JavaScript (ES modules, no build step), SVG for 2D, three.js/WebGL 
 | Degree-of-Freedom Analysis on a Distillation Process | `demos/distillation-degrees-of-freedom/` | SVG | a distillation flowsheet with random known streams; degrees of freedom of the column, condenser, reboiler or whole process |
 | Predator-Prey Ecosystem: A Real-Time Agent-Based Simulation | `demos/predator-prey-agents/` | SVG | foxes and rabbits as agents in a square, run in real time; growth rates, mobilities and fox endurance |
 | Batch Distillation | `demos/batch-distillation/` | SVG | one mole of a binary mixture distilled flask by flask: the still, the condenser, the flasks, x–y and T–x–y plots for no, minimum- and maximum-boiling azeotropes |
+| Constrained Random Walk | `demos/constrained-random-walk/` | SVG | a random walk in a square split by a wall with an opening: number of steps, step size, opening and wall sliders, a draggable start |
 
 The apps came in groups: the first three (motion planning, rotations, Euler angles); seven more from the
 seven-link PRM to robot singularities, added in v0.1.12 as further proofs of concept (developed first in a separate,
@@ -113,7 +114,7 @@ five on fields and machines, from three charges on a line to solar energy on the
 and ecology, from a hypercube rotating in 4D to the Lotka-Volterra competition model; and, from Dr. Becker's Lecture 22
 notebook, attractive and repulsive potential fields in four tabs in v0.1.42, renamed Artificial Potential Fields with
 an obstacle pad (add, remove and drag coloured locators) and a ρ<sub>0</sub> slider for the sum in v0.1.43; and eight by other authors in v0.1.44, from a Carnot cycle with irreversible
-heat transfer to batch distillation.
+heat transfer to batch distillation; and a constrained random walk in v0.1.45.
 
 ## Where the code runs
 

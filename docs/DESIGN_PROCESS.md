@@ -93,6 +93,7 @@ it is verified:
 | Degree-of-Freedom Analysis on a Distillation Process | [`demos/distillation-degrees-of-freedom/DESIGN.md`](../demos/distillation-degrees-of-freedom/DESIGN.md) | `demos/distillation-degrees-of-freedom/` |
 | Predator-Prey Ecosystem: A Real-Time Agent-Based Simulation | [`demos/predator-prey-agents/DESIGN.md`](../demos/predator-prey-agents/DESIGN.md) | `demos/predator-prey-agents/` |
 | Batch Distillation | [`demos/batch-distillation/DESIGN.md`](../demos/batch-distillation/DESIGN.md) | `demos/batch-distillation/` |
+| Constrained Random Walk | [`demos/constrained-random-walk/DESIGN.md`](../demos/constrained-random-walk/DESIGN.md) | `demos/constrained-random-walk/` |
 
 The originals came without design documents. Version 0.1.6 added best-effort design documents
 reconstructed from the original notebooks (their code, captions and details text) and from the

@@ -1,0 +1,144 @@
+
+### [Title]
+Constrained Random Walk
+
+### [Section]
+Caption<<PaneSelectorBox>>
+
+### [Text]
+\<This Demonstration simulates a random walk of a particle constrained within a square. An impermeable wall divides the square into two equal parts and has a central opening that lets the particle move between the two halves.\>
+
+### [Text]
+\<The particle starts at the red locator and ends at the green circle; you can drag the red locator.\>
+
+### [Text]
+\<Each successive step of the particle is a vector with standard normal components. This results in the angle following a uniform distribution and the norm following a Rayleigh distribution.\>
+
+### [Section]
+Initialization Code<<PaneSelectorBox>>
+
+### [CodeText]
+If you provide initialization code, include a SaveDefinitions->True option in the Manipulate.
+
+### [Section]
+Manipulate<<PaneSelectorBox>>
+
+### [Input]
+Manipulate[
+DynamicModule[{path},SeedRandom[123];
+path=FoldList[nextStep[#1,#2,h,w]&,pt,d RandomVariate[RayleighDistribution[1],5000]];
+Dynamic@ListLinePlot[path[[;;time]],PlotRange->{{0,100},{0,100}},Frame->True,FrameTicks->None,AspectRatio->1,PlotLegends->Placed[Text@Row[{Style["\<\[CirclePlus]: start\>",Bold,Red,14],Style["\<O: stop\>",Bold,Darker@Green,13]},Spacer[10]],{Left,Top}],Epilog->{Thick,Darker@Green,Circle[path[[time]],1],FaceForm[LightGray],EdgeForm[Black],Rectangle[{50-w/2,0},{50+w/2,50-h/2}],Rectangle[{50-w/2,50+h/2},{50+w/2,100}]},ImageSize->430]],
+Grid[{{Control[{{time,5000,"\<number of steps\>"},1,5000,1,ImageSize->Small,Appearance->"\<Labeled\>"}],Control[{{d,1.5,"\<mean step size\>"},.5,3,.01,ImageSize->Small,Appearance->"\<Labeled\>"}]},
+{Control[{{h,15,"\<opening size\>"},2.5,25,.1,ImageSize->Small,Appearance->"\<Labeled\>"}],
+Control[{{w,10,"\<wall thickness\>"},.5,25,.1,ImageSize->Small,Appearance->"\<Labeled\>"}]}}],
+{{pt,{16.9,36.8},"\<starting point\>"},{0,0},{37,100},Locator,Appearance->Style["\<\[CirclePlus]\>",Bold,Red,20]},TrackedSymbols:>Manipulate,
+Initialization:>{(*barrier crossed or walls hit??*)
+xBarrierQ[{x1_,y1_},{x2_,y2_},h_,w_]:=
+Which[
+		x2<0||y2<0||x2>100||y2>100,True,
+		Max[x1,x2]>50-w/2&&Min[x1,x2]<50+w/2&&y2<50-h/2,True,
+		Max[x1,x2]>50-w/2&&Min[x1,x2]<50+w/2&&y2>50+h/2,True,
+True,False];
+nextStep[{x1_,y1_} ,δ_,h_,w_]:=Module[{x2,y2},
+{x2,y2}={x1,y1}+δ {Cos[Theta],Sin[Theta]}/.Theta->Random[Real,{0,2π}];
+If[xBarrierQ[{x1,y1},{x2,y2},h,w],{x1,y1},{x2,y2}]]}]
+
+### [Output] (skipped cached output)
+
+### [Section]
+Snapshots<<PaneSelectorBox>>
+
+### [Output] (skipped cached output)
+
+### [Output] (skipped cached output)
+
+### [Output] (skipped cached output)
+
+### [Output] (skipped cached output)
+
+### [Section]
+Source & Additional Information
+
+### [Subsection]
+Contributed By<<PaneSelectorBox>>
+
+### [Text]
+Erik Mahieu
+
+### [Subsection]
+Details & Citations<<PaneSelectorBox>>
+
+### [Text]
+Details, references or citation information
+
+### [Subsection]
+References<<PaneSelectorBox>>
+
+### [Text]
+References for demonstration.
+
+### [Subsection]
+Submission Notes<<PaneSelectorBox>>
+
+### [Text]
+Additional information for the reviewer.
+
+### [Subsection]
+Keywords<<PaneSelectorBox>>
+
+### [Item]
+Random Walk
+
+### [Item]
+Brownian Motion
+
+### [Subsection]
+Categories<<PaneSelectorBox>>
+
+### [Output] (skipped cached output)
+
+### [Subsection]
+Related Demonstrations<<PaneSelectorBox>>
+
+### [Item]
+Link to a related demonstration
+
+### [Subsection]
+External Links<<PaneSelectorBox>>
+
+### [Text]
+Random Walk
+
+### [Text]
+Rayleigh Distribution
+
+### [Subsection]
+Related Symbols<<PaneSelectorBox>>
+
+### [Item]
+SymbolName (documented Wolfram Language symbol)
+
+### [Subsection]
+Published Date<<PaneSelectorBox>>
+
+### [Text]
+2013-07-26
+
+### [Subsection]
+Compatibility<<PaneSelectorBox>>
+
+### [Subsubsection]
+AR Support<<PaneSelectorBox>>
+
+### [Output] (skipped cached output)
+
+### [Subsubsection]
+Wolfram Language Version<<PaneSelectorBox>>
+
+### [Text]
+6
+
+### [Subsubsection]
+Cloud Support<<PaneSelectorBox>>
+
+### [Output] (skipped cached output)

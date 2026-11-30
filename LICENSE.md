@@ -2,7 +2,7 @@
 
 ## Summary
 
-The eighty-seven web applications in `demos/` are **adaptations** (JavaScript / SVG / WebGL translations)
+The eighty-eight web applications in `demos/` are **adaptations** (JavaScript / SVG / WebGL translations)
 of Wolfram Demonstrations Project content (two, line-parameterization and potential-fields, of lecture notebooks by a Demonstrations author, licensed alike), which is licensed under the
 **Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported licence (CC BY-NC-SA 3.0)**,
 <https://creativecommons.org/licenses/by-nc-sa/3.0/>
@@ -116,6 +116,7 @@ Licence texts: [`LICENSES/CC-BY-NC-SA-3.0.txt`](LICENSES/CC-BY-NC-SA-3.0.txt) an
 | `demos/distillation-degrees-of-freedom/**`, `tests/unit/distillation-degrees-of-freedom.test.js`, `tests/e2e/distillation-degrees-of-freedom.spec.js`, `docs/checklists/distillation-degrees-of-freedom.md` | CC BY-NC-SA 3.0 | the port of "Degree-of-Freedom Analysis on a Distillation Process" (Rachael L. Baumann, Janet deGrazia, John L. Falconer, Nathan S. Nelson and Nick Bongiardina), its tests and its manual checklist |
 | `demos/predator-prey-agents/**`, `tests/unit/predator-prey-agents.test.js`, `tests/e2e/predator-prey-agents.spec.js`, `docs/checklists/predator-prey-agents.md` | CC BY-NC-SA 3.0 | the port of "Predator-Prey Ecosystem: A Real-Time Agent-Based Simulation" (Hiroki Sayama), its tests and its manual checklist |
 | `demos/batch-distillation/**`, `tests/unit/batch-distillation.test.js`, `tests/e2e/batch-distillation.spec.js`, `docs/checklists/batch-distillation.md` | CC BY-NC-SA 3.0 | the port of "Batch Distillation" (Neil Hendren and John L. Falconer), its tests and its manual checklist |
+| `demos/constrained-random-walk/**`, `tests/unit/constrained-random-walk.test.js`, `tests/e2e/constrained-random-walk.spec.js`, `docs/checklists/constrained-random-walk.md` | CC BY-NC-SA 3.0 | the port of "Constrained Random Walk" (Erik Mahieu), its tests and its manual checklist |
 | `index.html`, `README.md`, `LICENSE.md` | CC BY-NC-SA 3.0 | describe and present the adaptations |
 | `docs/original-source/**`, `docs/original-snapshots/**`, `docs/MANUAL_TEST_CHECKLIST.md`, `docs/checklists/**` | CC BY-NC-SA 3.0 | readable copies of / pictures from / derived from the originals |
 | `demos/distance-norms/**`, `tests/unit/distance-norms.test.js`, `tests/golden/distance-norms.golden.test.js`, `tests/golden/distance-norms.original-states.json`, `tests/e2e/distance-norms.spec.js`, `docs/original-source/distance-norms.txt`, `docs/original-snapshots/distance-norms-*.png`, `docs/checklists/distance-norms.md` (batch A) | CC BY-NC-SA 3.0 | the "Distance Norms in Robot Workspace and Phase Space" port, its tests and the data and pictures taken from its original |
@@ -222,8 +223,9 @@ Licence texts: [`LICENSES/CC-BY-NC-SA-3.0.txt`](LICENSES/CC-BY-NC-SA-3.0.txt) an
 | `demos/distillation-degrees-of-freedom/` | "Degree-of-Freedom Analysis on a Distillation Process" — <https://demonstrations.wolfram.com/DegreeOfFreedomAnalysisOnADistillationProcess/> (published 2016-03-30) | Rachael L. Baumann, Janet deGrazia, John L. Falconer, Nathan S. Nelson and Nick Bongiardina |
 | `demos/predator-prey-agents/` | "Predator-Prey Ecosystem: A Real-Time Agent-Based Simulation" — <https://demonstrations.wolfram.com/PredatorPreyEcosystemARealTimeAgentBasedSimulation/> (published 2011-03-07) | Hiroki Sayama |
 | `demos/batch-distillation/` | "Batch Distillation" — <https://demonstrations.wolfram.com/BatchDistillation/> (published 2019-05-30) | Neil Hendren and John L. Falconer |
+| `demos/constrained-random-walk/` | "Constrained Random Walk" — <https://demonstrations.wolfram.com/ConstrainedRandomWalk/> (published 2013-07-26) | Erik Mahieu |
 
-Eighty-five were published by the Wolfram Demonstrations Project under CC BY-NC-SA 3.0. Two (line-parameterization,
+Eighty-six were published by the Wolfram Demonstrations Project under CC BY-NC-SA 3.0. Two (line-parameterization,
 potential-fields) are adapted from lecture notebooks Aaron T. Becker gave Tico to convert; they are licensed as his
 Demonstrations, CC BY-NC-SA 3.0.
 

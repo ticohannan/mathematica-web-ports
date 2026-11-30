@@ -84,4 +84,5 @@ export const SCENARIOS = {
   'asteroid-belt-resonance': { state: { k: 1 }, probe: '(v) => v.shownGap.radius', original: 1.7345, corrected: 2.5015, digits: 3 },
   'planetary-atmosphere-single-layer': { state: { planet: 3, 'ϵ': 0.8, 'α': 0.75, d: 1 }, probe: '(v) => v.labels.Tp', original: '224 K = −49 °C', corrected: '264 K = −9 °C', reapply: true },
   'solar-yield-mounting-systems': { state: {}, probe: '(v) => v.yieldLabel', original: 'Energy Yield kW/h/da', corrected: 'Energy Yield kWh/m2/day' },
+  'constrained-random-walk': { state: { d: 3, h: 10, w: 0.5 }, probe: '(v) => v.wallCuts', original: 3, corrected: 0 },
 };
